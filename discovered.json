@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T07:09:19+00:00",
+"generated_at": "2026-12-27T07:49:24+00:00",
 "reader": "rules",
 "counts": {
 "businesses": 33,
@@ -9,7 +9,7 @@
 },
 "businesses": {
 "greensrestaurants.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Greens",
 "website": "https://greensrestaurants.co.za/",
 "category": "restaurant",
@@ -24,7 +24,7 @@
 "suburb": "Plattekloof"
 },
 "wangthai.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Wang Thai",
 "website": "https://www.wangthai.co.za/",
 "category": "restaurant",
@@ -37,7 +37,7 @@
 "suburb": "Milnerton"
 },
 "nitida.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Cassia",
 "website": "https://nitida.co.za/cassia-restaurant",
 "category": "restaurant",
@@ -52,7 +52,7 @@
 "suburb": "Burgundy Estate"
 },
 "coppercollection.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Patina",
 "website": "https://coppercollection.co.za/patina/",
 "category": "restaurant",
@@ -66,7 +66,7 @@
 "specials_pages": []
 },
 "bloemendalestate.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Bon Amis",
 "website": "https://bloemendalestate.co.za/bon-amis",
 "category": "restaurant",
@@ -74,12 +74,12 @@
 "lat": -33.82915,
 "lng": 18.5986,
 "found_via": "OpenStreetMap",
-"error": "Unexpected error in _crawl_web at line 799 in _crawl_web (../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/crawl4ai/async_c",
+"error": "Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/crawl4ai/async_c",
 "specials": [],
 "suburb": "Eversdal"
 },
 "meerendal.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "LaRomantica",
 "website": "https://meerendal.co.za/laromantica",
 "category": "restaurant",
@@ -92,7 +92,7 @@
 "suburb": "Durbanville"
 },
 "onsgenot.com": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Ons Genot",
 "website": "www.onsgenot.com",
 "category": "restaurant",
@@ -100,12 +100,12 @@
 "lat": -33.87859,
 "lng": 18.79401,
 "found_via": "OpenStreetMap",
-"error": "Unexpected error in _crawl_web at line 524 in crawl (../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/crawl4ai/async_crawle",
+"error": "Unexpected error in _crawl_web at line 534 in crawl (../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/crawl4ai/async_crawle",
 "specials": [],
 "suburb": null
 },
 "kneadbakery.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Knead Bakery",
 "website": "https://www.kneadbakery.co.za/",
 "category": "bakery",
@@ -119,7 +119,7 @@
 "suburb": "Panorama"
 },
 "absolutepets.com": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Absolute Pets",
 "website": "https://absolutepets.com/",
 "category": "pet",
@@ -129,14 +129,13 @@
 "found_via": "OpenStreetMap",
 "specials": [],
 "specials_pages": [
-"https://www.absolutepets.com/shop/category/ultra-pet-optiwoof-adult-promo",
 "https://www.absolutepets.com/legal/promotion-special-offer-terms-and-conditions"
 ],
 "shop_platform": null,
 "suburb": "Protea Heights"
 },
 "polkadraaifarm.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Polkadraai Strawberry Farm",
 "website": "https://polkadraaifarm.co.za/",
 "category": "farm",
@@ -152,7 +151,7 @@
 "suburb": "Blue Downs"
 },
 "boerandbutcher.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "The Boer & Butcher",
 "website": "https://www.boerandbutcher.co.za/",
 "category": "butcher",
@@ -169,7 +168,7 @@
 "shop_platform": null
 },
 "amicipizzeria.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Amici - The Sandown",
 "website": "https://amicipizzeria.co.za/",
 "category": "restaurant",
@@ -183,7 +182,7 @@
 "specials_pages": []
 },
 "alchemyroasters.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Alchemy Coffee Roasters",
 "website": "https://www.alchemyroasters.co.za/",
 "category": "cafe",
@@ -197,7 +196,7 @@
 "suburb": "Welgemoed"
 },
 "cakeprincess.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Cake Princess",
 "website": "https://cakeprincess.co.za",
 "category": "fast food",
@@ -215,7 +214,7 @@
 ]
 },
 "portalia.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Portalia Pizzeria & Deli",
 "website": "https://www.portalia.co.za/",
 "category": "restaurant",
@@ -229,7 +228,7 @@
 "specials_pages": []
 },
 "kleinroosboom.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Jéan Restaurant",
 "website": "https://kleinroosboom.co.za/jean-restaurant-and-deli/",
 "category": "restaurant",
@@ -243,7 +242,7 @@
 "specials_pages": []
 },
 "brackenfellnursery.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Brackenfell Nursery",
 "website": "https://brackenfellnursery.co.za/",
 "category": "garden centre",
@@ -258,10 +257,10 @@
 "https://brackenfellnursery.co.za/product-category/accessories/furniture-features/"
 ],
 "shop_platform": "woocommerce",
-"error": "Unexpected error in _crawl_web at line 58 in run_async (../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/u"
+"error": "Blocked by anti-bot protection: HTTP 403 with HTML content (189946 bytes)"
 },
 "koffieman.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Koffieman",
 "website": "https://koffieman.co.za/",
 "category": "cafe",
@@ -275,7 +274,7 @@
 "specials_pages": []
 },
 "alpinedeli.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Alpine Deli & Eatery Durbanville",
 "website": "https://www.alpinedeli.co.za/",
 "category": "restaurant",
@@ -291,7 +290,7 @@
 ]
 },
 "joostenberg.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Joostenberg Bistro",
 "website": "https://joostenberg.co.za/",
 "category": "restaurant",
@@ -301,11 +300,10 @@
 "found_via": "OpenStreetMap",
 "specials": [],
 "specials_pages": [],
-"suburb": null,
-"error": "Blocked by anti-bot protection: HTTP 403 with HTML content (149677 bytes)"
+"suburb": null
 },
 "pafos.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Pafos",
 "website": "https://www.pafos.co.za",
 "category": "restaurant",
@@ -321,7 +319,7 @@
 "suburb": "Century City"
 },
 "dairyexchange.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Dairy Exchange",
 "website": "https://www.dairyexchange.co.za/",
 "category": "dairy",
@@ -335,7 +333,7 @@
 "suburb": "Brackenfell"
 },
 "cattlebaron.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Cattle Baron Durbanville",
 "website": "https://www.cattlebaron.co.za/cattle-baron-durbanville",
 "category": "restaurant",
@@ -349,7 +347,7 @@
 "specials_pages": []
 },
 "oldtownmotorcycles.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Old Town Motorcycles",
 "website": "https://oldtownmotorcycles.co.za",
 "category": "cafe",
@@ -361,11 +359,11 @@
 "found_via": "OpenStreetMap",
 "specials": [],
 "specials_pages": [
-"https://vastfm.com/tubidy/#key-features"
+"https://tubidymediax.com.co/search/gumba-fire-feat-mr-jazziq-focalistic"
 ]
 },
 "chocolatbistro.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Chocolat Bistro",
 "website": "https://chocolatbistro.co.za/",
 "category": "restaurant",
@@ -378,7 +376,7 @@
 "suburb": "Durbanville"
 },
 "oatlandscafe.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Oatlands Café",
 "website": "https://oatlandscafe.co.za/",
 "category": "cafe",
@@ -393,7 +391,7 @@
 "suburb": "Bloubergrant"
 },
 "woolworths.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Woolworths Cafe Village Square",
 "website": "https://woolworths.co.za",
 "category": "cafe",
@@ -403,11 +401,11 @@
 "lat": -33.82943,
 "lng": 18.6484,
 "found_via": "OpenStreetMap",
-"error": "Unexpected error in _crawl_web at line 799 in _crawl_web (../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/crawl4ai/async_c",
+"error": "Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/crawl4ai/async_c",
 "specials": []
 },
 "paarldeville.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Paarl de Ville",
 "website": "https://paarldeville.co.za",
 "category": "restaurant",
@@ -420,7 +418,7 @@
 "suburb": null
 },
 "thefarmeatery.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "The Farm Eatery",
 "website": "https://thefarmeatery.co.za/",
 "category": "restaurant",
@@ -435,7 +433,7 @@
 "suburb": "Durbanville"
 },
 "papazbistro.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Papaz Bistro",
 "website": "https://www.papazbistro.co.za",
 "category": "restaurant",
@@ -450,7 +448,7 @@
 "suburb": "Brackenfell"
 },
 "peppajacks.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Peppa Jack's Tex-Mex Grill & Bar",
 "website": "https://www.peppajacks.co.za/",
 "category": "restaurant",
@@ -464,7 +462,7 @@
 "suburb": "Durbanville"
 },
 "olivebistro.co.za": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "The Olive Bistro",
 "website": "https://www.olivebistro.co.za",
 "category": "restaurant",
@@ -480,7 +478,7 @@
 ]
 },
 "bootlegger.coffee": {
-"checked": "2026-12-20",
+"checked": "2026-12-27",
 "name": "Bootlegger Durbanville",
 "website": "https://bootlegger.coffee/",
 "category": "cafe",
